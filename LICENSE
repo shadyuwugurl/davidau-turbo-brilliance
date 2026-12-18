@@ -1,0 +1,7 @@
+The packaging code, skill, scripts, and documentation in this repository are provided as-is for personal and research use.
+
+The original system prompts, reasoning frameworks, persona definitions, and Jinja logic are Copyright David Belton (DavidAU) 2026. All rights reserved by the original author.
+
+See https://huggingface.co/DavidAU and the model cards linked inside the templates for the authoritative source.
+
+Contact the original author for any commercial use, redistribution of the system prompts themselves, or derivative works of the core Turbo-Brilliance constructs.
